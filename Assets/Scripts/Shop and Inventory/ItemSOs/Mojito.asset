@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 982780ed56addff4e9f37b442608f93d, type: 3}
+  m_Name: Mojito
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSO
+  itemName: Mojito
+  itemDescription: uuuuuuuuuh
+  itemIcon: {fileID: 1695686949290311567, guid: bf90d002d5909a24bb018476d0bce84f, type: 3}
+  price: 1500
+  winMultiplier: 1.3
+  lossMultiplier: 0.75

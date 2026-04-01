@@ -1,0 +1,20 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 982780ed56addff4e9f37b442608f93d, type: 3}
+  m_Name: Safety Water
+  m_EditorClassIdentifier: Assembly-CSharp::ItemSO
+  itemName: Safety Water
+  itemDescription: glug glug glug
+  itemIcon: {fileID: 4185708178502870909, guid: 0702ea41a773d0143a8143d1a9f2172f, type: 3}
+  price: 1000
+  winMultiplier: 1.1
+  lossMultiplier: 1

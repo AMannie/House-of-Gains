@@ -1,0 +1,1817 @@
+fileFormatVersion: 2
+guid: 9dd8eef567a8990438c97a400a9b6fad
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1484804356148436872
+    second: Sign 1 Glow - OPEN_0
+  - first:
+      213: 8606229796911113044
+    second: Sign 1 Glow - OPEN_1
+  - first:
+      213: 5190831475367557994
+    second: Sign 1 Glow - OPEN_2
+  - first:
+      213: -2212302113786630237
+    second: Sign 1 Glow - OPEN_3
+  - first:
+      213: -5855540067311438939
+    second: Sign 1 Glow - OPEN_4
+  - first:
+      213: -5068291550970693162
+    second: Sign 1 Glow - OPEN_5
+  - first:
+      213: -6921398350434227727
+    second: Sign 1 Glow - OPEN_6
+  - first:
+      213: -1871812256026937609
+    second: Sign 1 Glow - OPEN_7
+  - first:
+      213: 7634960149348963229
+    second: Sign 1 Glow - OPEN_8
+  - first:
+      213: 8170204733678340852
+    second: Sign 1 Glow - OPEN_9
+  - first:
+      213: -7983558928268910109
+    second: Sign 1 Glow - OPEN_10
+  - first:
+      213: -3122879651278111134
+    second: Sign 1 Glow - OPEN_11
+  - first:
+      213: 5158052263527913194
+    second: Sign 1 Glow - OPEN_12
+  - first:
+      213: -2241622414631393869
+    second: Sign 1 Glow - OPEN_13
+  - first:
+      213: -7888036619629754848
+    second: Sign 1 Glow - OPEN_14
+  - first:
+      213: 6521947887291660045
+    second: Sign 1 Glow - OPEN_15
+  - first:
+      213: 2897392879176554867
+    second: Sign 1 Glow - OPEN_16
+  - first:
+      213: -224321384628581994
+    second: Sign 1 Glow - OPEN_17
+  - first:
+      213: 4280635037316439048
+    second: Sign 1 Glow - OPEN_18
+  - first:
+      213: -1441941439883265203
+    second: Sign 1 Glow - OPEN_19
+  - first:
+      213: 6158317909281217390
+    second: Sign 1 Glow - OPEN_20
+  - first:
+      213: -4819932164034953016
+    second: Sign 1 Glow - OPEN_21
+  - first:
+      213: -425696170395163029
+    second: Sign 1 Glow - OPEN_22
+  - first:
+      213: 1461596823430309930
+    second: Sign 1 Glow - OPEN_23
+  - first:
+      213: -2863866709582423623
+    second: Sign 1 Glow - OPEN_24
+  - first:
+      213: -9189833408503436846
+    second: Sign 1 Glow - OPEN_25
+  - first:
+      213: 7587532417017015202
+    second: Sign 1 Glow - OPEN_26
+  - first:
+      213: -339711083415524439
+    second: Sign 1 Glow - OPEN_27
+  - first:
+      213: -4027061228606517464
+    second: Sign 1 Glow - OPEN_28
+  - first:
+      213: 5220603612146305175
+    second: Sign 1 Glow - OPEN_29
+  - first:
+      213: -7936041971967746419
+    second: Sign 1 Glow - OPEN_30
+  - first:
+      213: -7414689374412311370
+    second: Sign 1 Glow - OPEN_31
+  - first:
+      213: 4936343509063516130
+    second: Sign 1 Glow - OPEN_32
+  - first:
+      213: -6331064758500859783
+    second: Sign 1 Glow - OPEN_33
+  - first:
+      213: -6471169459235438250
+    second: Sign 1 Glow - OPEN_34
+  - first:
+      213: 1422094374285624321
+    second: Sign 1 Glow - OPEN_35
+  - first:
+      213: -994489550568492653
+    second: Sign 1 Glow - OPEN_36
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 0
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 24
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 0
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_0
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 88f1e21f1b51b9410800000000000000
+      internalID: 1484804356148436872
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_1
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 453e44c07687f6770800000000000000
+      internalID: 8606229796911113044
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_2
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a6b333289b9890840800000000000000
+      internalID: 5190831475367557994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_3
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3afe6e3e2f25c41e0800000000000000
+      internalID: -2212302113786630237
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_4
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5a3b5df2551fcbea0800000000000000
+      internalID: -5855540067311438939
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_5
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6d93746ffafc9a9b0800000000000000
+      internalID: -5068291550970693162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_6
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f9a4651fd042ff90800000000000000
+      internalID: -6921398350434227727
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_7
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7f6ba41abacf506e0800000000000000
+      internalID: -1871812256026937609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_8
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d935538ddc3d4f960800000000000000
+      internalID: 7634960149348963229
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_9
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4facc1deae5626170800000000000000
+      internalID: 8170204733678340852
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_10
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3e122251473b43190800000000000000
+      internalID: -7983558928268910109
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_11
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26eb54db08d49a4d0800000000000000
+      internalID: -3122879651278111134
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_12
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae61b748435159740800000000000000
+      internalID: 5158052263527913194
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_13
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b5a75f5a4824e0e0800000000000000
+      internalID: -2241622414631393869
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_14
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 02602bfac70188290800000000000000
+      internalID: -7888036619629754848
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_15
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d07f0a97c0d928a50800000000000000
+      internalID: 6521947887291660045
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_16
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 379901af87b953820800000000000000
+      internalID: 2897392879176554867
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_17
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 72
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 69980b1a3ec03ecf0800000000000000
+      internalID: -224321384628581994
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_18
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 80c565cf2eed76b30800000000000000
+      internalID: 4280635037316439048
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_19
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d4bb7d076e13dfbe0800000000000000
+      internalID: -1441941439883265203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_20
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6b12a4a28db67550800000000000000
+      internalID: 6158317909281217390
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_21
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c08731eb392c1db0800000000000000
+      internalID: -4819932164034953016
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_22
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b662a55a69f971af0800000000000000
+      internalID: -425696170395163029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_23
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a2827692192a84410800000000000000
+      internalID: 1461596823430309930
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_24
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b9d54ba6608148d0800000000000000
+      internalID: -2863866709582423623
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_25
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2d9a22d6437277080800000000000000
+      internalID: -9189833408503436846
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_26
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ab6f0668845c4960800000000000000
+      internalID: 7587532417017015202
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_27
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9ab21cac19a194bf0800000000000000
+      internalID: -339711083415524439
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_28
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 82f092c16210d18c0800000000000000
+      internalID: -4027061228606517464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_29
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7980a17435f437840800000000000000
+      internalID: 5220603612146305175
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_30
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8e954a9fd38dd190800000000000000
+      internalID: -7936041971967746419
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_31
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b47a467c4bb91990800000000000000
+      internalID: -7414689374412311370
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_32
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2ef3903844a618440800000000000000
+      internalID: 4936343509063516130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_33
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 970ef83452a8328a0800000000000000
+      internalID: -6331064758500859783
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_34
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6514aec99a9c136a0800000000000000
+      internalID: -6471169459235438250
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_35
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 48
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 10440608c4b4cb310800000000000000
+      internalID: 1422094374285624321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_36
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 391f685d50dd232f0800000000000000
+      internalID: -994489550568492653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_37
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 411e4e566fe925a48b784f1fb33b1192
+      internalID: -797698447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_38
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f8f3689c3021c944a86a7a10694d0764
+      internalID: 2126169940
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_39
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 74bbbc4a9ead8c04c833e9cda7c6a7b7
+      internalID: -681173900
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_40
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b6583b2d8bb40684186a7c37f1351860
+      internalID: 832842365
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_41
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6d8742e617c487e42a8adac51157a7de
+      internalID: -1530148772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_42
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: be90789879a554b42956d91744d7d62d
+      internalID: 1900387526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_43
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b230fd8744f09264e995c35810779380
+      internalID: 1830824892
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_44
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a7e5d07da29e4144596d79833d02b7c7
+      internalID: -692745830
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_45
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bdbbba4f97992ca49a3b4350be0199be
+      internalID: 1887935024
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_46
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f12e42edbd98094bac80f926cfbf1de
+      internalID: 1491335639
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_47
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1a2abb172eae3b243bbc9df7259b0d53
+      internalID: 1689081634
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_48
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 304af9b47ad61124bb5fbed37059474e
+      internalID: 283279608
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_49
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e37b8e5e55d233c4f8f6e0766356a9a3
+      internalID: -285862706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_50
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5f06b2dfaecbf634baf35ae36a5b67a7
+      internalID: -1893701822
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_51
+      rect:
+        serializedVersion: 2
+        x: 465
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 78300ab921330084f9add9f5571f939f
+      internalID: 535341271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_52
+      rect:
+        serializedVersion: 2
+        x: 496
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 24db8d80553b16d428f75f329df29632
+      internalID: -1115297644
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_53
+      rect:
+        serializedVersion: 2
+        x: 527
+        y: 24
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fff1a9fa56755914dadd5c8fe709d0a7
+      internalID: -1427306519
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_54
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10f19797c580b5d4da545e9769ab7a15
+      internalID: -1350583450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_55
+      rect:
+        serializedVersion: 2
+        x: 31
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 54fb1d96fcd88ca4a915f437e1f22312
+      internalID: 947750882
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_56
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 31714d94d36e0ed46a2c05bae632ad70
+      internalID: 1191198330
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_57
+      rect:
+        serializedVersion: 2
+        x: 93
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d901dde6c58398f409f41d18a7edf023
+      internalID: 1271406279
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_58
+      rect:
+        serializedVersion: 2
+        x: 124
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 860c22f5d5d33f74da1242c8b48762de
+      internalID: -1337024953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_59
+      rect:
+        serializedVersion: 2
+        x: 155
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: dbe6a3623486f2943b284fd865751a7a
+      internalID: 1155867771
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_60
+      rect:
+        serializedVersion: 2
+        x: 186
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0b1853e6bce7b3846a7ceca9cd132649
+      internalID: -819953575
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_61
+      rect:
+        serializedVersion: 2
+        x: 217
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 570418c2165db524b8167ae6058ab895
+      internalID: 1290254927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_62
+      rect:
+        serializedVersion: 2
+        x: 248
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7d68606df2ee91c4e964298fef682d68
+      internalID: 1886801948
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_63
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c2d2a230be04f854e91e94fc21ef7150
+      internalID: 1630378211
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_64
+      rect:
+        serializedVersion: 2
+        x: 310
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a5199d2e3db851a4083948489c755efd
+      internalID: 461199520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_65
+      rect:
+        serializedVersion: 2
+        x: 341
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 5e2ca0c80bb6a5f4191143acd8896924
+      internalID: 610517073
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_66
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fded384daa95f0a4e89af9b4911c165e
+      internalID: 1191961526
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_67
+      rect:
+        serializedVersion: 2
+        x: 403
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 52c06c5cc3a77f34c83b5f2e5de91275
+      internalID: -1979267484
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sign 1 Glow - OPEN_68
+      rect:
+        serializedVersion: 2
+        x: 434
+        y: 0
+        width: 31
+        height: 24
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f155685bf367c724c8e2986893b752a9
+      internalID: -40007991
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 39578936540a4ad4ea20db6ea0948912
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":1.0,"y":1.0},"gridSpriteSize":{"x":31.0,"y":24.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":1,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      Sign 1 Glow - OPEN_0: 1484804356148436872
+      Sign 1 Glow - OPEN_1: 8606229796911113044
+      Sign 1 Glow - OPEN_10: -7983558928268910109
+      Sign 1 Glow - OPEN_11: -3122879651278111134
+      Sign 1 Glow - OPEN_12: 5158052263527913194
+      Sign 1 Glow - OPEN_13: -2241622414631393869
+      Sign 1 Glow - OPEN_14: -7888036619629754848
+      Sign 1 Glow - OPEN_15: 6521947887291660045
+      Sign 1 Glow - OPEN_16: 2897392879176554867
+      Sign 1 Glow - OPEN_17: -224321384628581994
+      Sign 1 Glow - OPEN_18: 4280635037316439048
+      Sign 1 Glow - OPEN_19: -1441941439883265203
+      Sign 1 Glow - OPEN_2: 5190831475367557994
+      Sign 1 Glow - OPEN_20: 6158317909281217390
+      Sign 1 Glow - OPEN_21: -4819932164034953016
+      Sign 1 Glow - OPEN_22: -425696170395163029
+      Sign 1 Glow - OPEN_23: 1461596823430309930
+      Sign 1 Glow - OPEN_24: -2863866709582423623
+      Sign 1 Glow - OPEN_25: -9189833408503436846
+      Sign 1 Glow - OPEN_26: 7587532417017015202
+      Sign 1 Glow - OPEN_27: -339711083415524439
+      Sign 1 Glow - OPEN_28: -4027061228606517464
+      Sign 1 Glow - OPEN_29: 5220603612146305175
+      Sign 1 Glow - OPEN_3: -2212302113786630237
+      Sign 1 Glow - OPEN_30: -7936041971967746419
+      Sign 1 Glow - OPEN_31: -7414689374412311370
+      Sign 1 Glow - OPEN_32: 4936343509063516130
+      Sign 1 Glow - OPEN_33: -6331064758500859783
+      Sign 1 Glow - OPEN_34: -6471169459235438250
+      Sign 1 Glow - OPEN_35: 1422094374285624321
+      Sign 1 Glow - OPEN_36: -994489550568492653
+      Sign 1 Glow - OPEN_37: -797698447
+      Sign 1 Glow - OPEN_38: 2126169940
+      Sign 1 Glow - OPEN_39: -681173900
+      Sign 1 Glow - OPEN_4: -5855540067311438939
+      Sign 1 Glow - OPEN_40: 832842365
+      Sign 1 Glow - OPEN_41: -1530148772
+      Sign 1 Glow - OPEN_42: 1900387526
+      Sign 1 Glow - OPEN_43: 1830824892
+      Sign 1 Glow - OPEN_44: -692745830
+      Sign 1 Glow - OPEN_45: 1887935024
+      Sign 1 Glow - OPEN_46: 1491335639
+      Sign 1 Glow - OPEN_47: 1689081634
+      Sign 1 Glow - OPEN_48: 283279608
+      Sign 1 Glow - OPEN_49: -285862706
+      Sign 1 Glow - OPEN_5: -5068291550970693162
+      Sign 1 Glow - OPEN_50: -1893701822
+      Sign 1 Glow - OPEN_51: 535341271
+      Sign 1 Glow - OPEN_52: -1115297644
+      Sign 1 Glow - OPEN_53: -1427306519
+      Sign 1 Glow - OPEN_54: -1350583450
+      Sign 1 Glow - OPEN_55: 947750882
+      Sign 1 Glow - OPEN_56: 1191198330
+      Sign 1 Glow - OPEN_57: 1271406279
+      Sign 1 Glow - OPEN_58: -1337024953
+      Sign 1 Glow - OPEN_59: 1155867771
+      Sign 1 Glow - OPEN_6: -6921398350434227727
+      Sign 1 Glow - OPEN_60: -819953575
+      Sign 1 Glow - OPEN_61: 1290254927
+      Sign 1 Glow - OPEN_62: 1886801948
+      Sign 1 Glow - OPEN_63: 1630378211
+      Sign 1 Glow - OPEN_64: 461199520
+      Sign 1 Glow - OPEN_65: 610517073
+      Sign 1 Glow - OPEN_66: 1191961526
+      Sign 1 Glow - OPEN_67: -1979267484
+      Sign 1 Glow - OPEN_68: -40007991
+      Sign 1 Glow - OPEN_7: -1871812256026937609
+      Sign 1 Glow - OPEN_8: 7634960149348963229
+      Sign 1 Glow - OPEN_9: 8170204733678340852
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
